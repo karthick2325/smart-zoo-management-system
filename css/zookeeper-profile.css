@@ -1,0 +1,403 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ================= ZOO BACKGROUND ================= */
+body{
+    min-height:100vh;
+    background:
+        radial-gradient(circle at top, rgba(0,180,255,0.15), transparent 40%),
+        url("../images/zoo_bg.png") no-repeat center center/cover;
+    color:#fff;
+}
+
+/* Dark overlay */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+/* ================= PAGE ================= */
+.page{
+    padding:14px 20px;
+}
+
+/* ================= PURE GLASS BASE ================= */
+.glass{
+    position:relative;
+    background:rgba(255,255,255,0.07);
+    backdrop-filter:blur(18px) saturate(150%);
+    -webkit-backdrop-filter:blur(18px) saturate(150%);
+    border-radius:16px;
+    padding:14px;
+    border:1px solid rgba(0,200,255,0.25);
+    transition:0.4s ease;
+    overflow:hidden;
+}
+
+/* Blue holographic scan line */
+.glass::after{
+    content:"";
+    position:absolute;
+    inset:-60%;
+    background:linear-gradient(
+        120deg,
+        transparent 30%,
+        rgba(0,180,255,0.35),
+        rgba(0,220,255,0.5),
+        rgba(0,180,255,0.35),
+        transparent 70%
+    );
+    transform:rotate(25deg);
+    opacity:0;
+    transition:0.4s;
+}
+
+/* Glow only on hover */
+.glass:hover::after{
+    opacity:1;
+    animation:blueScan 2.5s linear infinite;
+}
+
+.glass:hover{
+    box-shadow:
+        0 0 12px rgba(0,180,255,0.8),
+        0 0 25px rgba(0,180,255,0.6),
+        inset 0 0 12px rgba(0,180,255,0.4);
+}
+
+/* ================= TOP BAR ================= */
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.top-bar h2{
+    font-size:20px;
+    letter-spacing:1px;
+    color:#7fdfff;
+    text-shadow:
+        0 0 5px rgba(0,180,255,0.7),
+        0 0 10px rgba(0,180,255,0.5);
+}
+
+.top-right{
+    display:flex;
+    gap:15px;
+}
+
+.top-right a{
+    color:#7fdfff;
+    text-decoration:none;
+}
+
+/* ================= GRID ================= */
+.grid{
+    display:grid;
+    grid-template-columns:320px 1fr 1fr;
+    gap:12px;
+}
+
+/* ================= PROFILE CARD ================= */
+.profile-card{
+    grid-row:1 / span 3;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+/* Header */
+.profile-header{
+    text-align:center;
+}
+
+.profile-header img{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    border:3px solid #3fd2ff;
+    box-shadow:
+        0 0 10px rgba(0,180,255,0.8),
+        0 0 20px rgba(0,180,255,0.6);
+}
+
+.profile-header h3{
+    margin-top:6px;
+    color:#bfefff;
+}
+
+/* Role tag */
+.role-tag{
+    display:inline-block;
+    margin-top:4px;
+    background:rgba(0,180,255,0.25);
+    padding:4px 14px;
+    border-radius:20px;
+    font-size:12px;
+    color:#9fe7ff;
+    box-shadow:0 0 8px rgba(0,180,255,0.7);
+}
+
+/* ================= INFO GRID ================= */
+.profile-info{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:6px;
+}
+
+.profile-info div{
+    background:rgba(255,255,255,0.06);
+    padding:6px;
+    border-radius:8px;
+    font-size:13px;
+}
+
+/* ================= STATUS ================= */
+.status{
+    text-align:center;
+    padding:6px;
+    border-radius:20px;
+    font-weight:bold;
+    background:rgba(0,180,255,0.35);
+    color:#e6faff;
+    box-shadow:
+        0 0 10px rgba(0,180,255,0.9),
+        inset 0 0 6px rgba(0,180,255,0.6);
+}
+
+/* ================= STATS ================= */
+.profile-stats{
+    display:flex;
+    gap:6px;
+}
+
+.stat-box{
+    flex:1;
+    text-align:center;
+    padding:8px;
+    border-radius:10px;
+    background:rgba(255,255,255,0.07);
+}
+
+.stat-box h4{
+    font-size:18px;
+    color:#6fdcff;
+    text-shadow:0 0 6px rgba(0,180,255,0.7);
+}
+
+/* ================= BOXES ================= */
+.box{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.box h3{
+    font-size:16px;
+    color:#7fdfff;
+    text-shadow:0 0 6px rgba(0,180,255,0.6);
+    border-bottom:1px solid rgba(0,180,255,0.3);
+    padding-bottom:4px;
+}
+
+/* ================= ANIMALS ================= */
+.animals{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:8px;
+}
+
+.animal{
+    text-align:center;
+    padding:6px;
+    border-radius:10px;
+    background:rgba(255,255,255,0.06);
+    font-size:12px;
+    transition:0.3s;
+}
+
+.animal:hover{
+    box-shadow:
+        0 0 10px rgba(0,180,255,0.9),
+        0 0 18px rgba(0,180,255,0.7);
+    transform:scale(1.05);
+}
+
+.animal img{
+    width:40px;
+}
+
+/* ================= TABLE ================= */
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+}
+
+th,td{
+    padding:6px;
+    border-bottom:1px solid rgba(0,180,255,0.25);
+}
+
+.green{color:#00ff9d;}
+.yellow{color:#ffd700;}
+
+/* ================= ACTION BAR ================= */
+.actions{
+    grid-column:1 / span 3;
+    display:flex;
+    justify-content:flex-end;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.actions button{
+    background:rgba(0,180,255,0.3);
+    border:1px solid rgba(0,180,255,0.7);
+    color:#dff6ff;
+    padding:7px 16px;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.actions button:hover{
+    background:rgba(0,200,255,0.6);
+    color:#000;
+    box-shadow:
+        0 0 12px rgba(0,180,255,1),
+        0 0 22px rgba(0,180,255,0.8);
+}
+
+.actions .danger{
+    background:rgba(255,0,0,0.4);
+    border:1px solid #ff4d4d;
+    color:#ffdede;
+}
+
+.actions .danger:hover{
+    box-shadow:0 0 15px rgba(255,80,80,1);
+}
+
+/* ================= HOLOGRAPHIC ANIMATION ================= */
+@keyframes blueScan{
+    0%{ transform:translateX(-120%) rotate(25deg); }
+    100%{ transform:translateX(120%) rotate(25deg); }
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+    .profile-card{
+        grid-row:auto;
+    }
+    .actions{
+        justify-content:center;
+    }
+}
+
+/* ==================================================
+   FORCE GLASS BOX APPEARANCE FOR ALL CONTENT SECTIONS
+   (Shift, Animals, Medical, Leave)
+================================================== */
+
+.box.glass{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(0,200,255,0.35);
+    border-radius:16px;
+    padding:14px;
+    box-shadow:
+        0 0 12px rgba(0,180,255,0.6),
+        inset 0 0 10px rgba(0,180,255,0.35);
+}
+
+/* Ensure spacing consistency */
+.box.glass > *{
+    position:relative;
+    z-index:1;
+}
+
+/* Stronger title separation */
+.box.glass h3{
+    margin-bottom:8px;
+    padding-bottom:6px;
+    border-bottom:1px solid rgba(0,200,255,0.4);
+}
+
+/* Leave history table container fix */
+.box.glass table{
+    background:rgba(0,0,0,0.25);
+    border-radius:12px;
+    overflow:hidden;
+}
+
+/* Assigned animals cards stronger box */
+.box.glass .animal{
+    background:rgba(0,180,255,0.18);
+    border:1px solid rgba(0,200,255,0.35);
+}
+
+/* Medical / shift text spacing */
+.box.glass p{
+    line-height:1.5;
+}
+
+/* ================= STATUS VISIBILITY FIX ================= */
+/* ================= STATUS VISIBILITY FIX (FINAL) ================= */
+
+.status{
+    margin:12px auto 6px;
+    padding:10px 0;
+    width:90%;
+    text-align:center;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    border:1px solid rgba(0,180,255,0.6);
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(8px);
+}
+
+/* ON DUTY */
+.status.on{
+    background:linear-gradient(135deg,#00ff9d,#00c27a);
+    color:#002;
+    border-color:#00ff9d;
+    box-shadow:
+        0 0 14px rgba(0,255,157,0.95),
+        inset 0 0 8px rgba(0,0,0,0.35);
+}
+
+/* OFF DUTY */
+.status.off{
+    background:linear-gradient(135deg,#ff5c5c,#c0392b);
+    color:#fff;
+    border-color:#ff5c5c;
+    box-shadow:
+        0 0 14px rgba(255,80,80,0.95),
+        inset 0 0 8px rgba(0,0,0,0.35);
+}
+
+/* ON LEAVE */
+.status.leave{
+    background:linear-gradient(135deg,#ffd84d,#f39c12);
+    color:#332200;
+    border-color:#ffd84d;
+    box-shadow:
+        0 0 14px rgba(255,216,77,0.95),
+        inset 0 0 8px rgba(0,0,0,0.35);
+}
+

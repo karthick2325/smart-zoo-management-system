@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: url("../images/zoo_bg.png") no-repeat center center/cover;
+    color: #fff;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    margin: 20px;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.55);
+    border: 1px solid #3fffd8;
+    backdrop-filter: blur(6px);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-left i {
+    font-size: 35px;
+    color: #3fffd8;
+}
+
+.header-left p {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.header-right h2 {
+    color: #3fffd8;
+    letter-spacing: 1px;
+}
+
+/* DASHBOARD GRID */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+/* CARDS */
+.card {
+    background: rgba(0,0,0,0.55);
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #3fffd8;
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #aefeff;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #3fffd8;
+}
+
+.count {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.card button {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 1px solid #3fffd8;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #3fffd8;
+    color: #000;
+}
+
+/* DANGER CARD */
+.danger {
+    border-color: #ff5c5c;
+}
+
+.danger .icon {
+    color: #ff5c5c;
+}
+
+.danger-btn {
+    border-color: #ff5c5c;
+}
+
+.danger-btn:hover {
+    background: #ff5c5c;
+    color: #000;
+}
+
+/* HEALTH SUMMARY */
+.health-summary {
+    margin: 20px;
+    padding: 15px 25px;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.55);
+    border: 1px solid #3fffd8;
+    backdrop-filter: blur(6px);
+}
+
+.health-summary h3 {
+    margin-bottom: 10px;
+}
+
+.health-summary span {
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.good { color: #4cff4c; }
+.moderate { color: #ffcc00; }
+.critical { color: #ff5c5c; }

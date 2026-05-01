@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,20,40,0.7), rgba(0,20,40,0.7)),
+        url("../images/zoo_bg.png") center/cover no-repeat;
+    color: #eaf6ff;
+    padding: 30px;
+}
+
+.dashboard {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header h2 {
+    text-shadow: 0 0 15px rgba(0,180,255,0.8);
+}
+
+.table-box {
+    background: rgba(10,30,60,0.45);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0,180,255,0.4);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background: rgba(0,180,255,0.3);
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.badge.maintenance {
+    background: #ff4444;
+    color: white;
+}
+
+.actions {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.actions button {
+    padding: 12px 22px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #00b7ff, #0066ff);
+    color: white;
+    font-weight: 600;
+}

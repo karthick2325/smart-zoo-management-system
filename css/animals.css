@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===============================
+   BODY – FIXED BACKGROUND + BODY SCROLL
+=============================== */
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    background: url("../images/animals/zoo_bg.png")
+        no-repeat center center / cover;
+    background-attachment: fixed;     /* ✅ BACKGROUND FIXED */
+
+    position: relative;
+    overflow-y: auto;                 /* ✅ BODY SCROLL ENABLED */
+    overflow-x: hidden;
+}
+
+/* ===============================
+   DARK OVERLAY
+=============================== */
+.bg-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 15, 30, 0.75);
+    z-index: 0;
+}
+
+/* ===============================
+   MAIN DASHBOARD
+=============================== */
+.dashboard {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+    color: #ffffff;
+}
+
+/* ===============================
+   TITLE
+=============================== */
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    color: #d6f4ff;
+    text-shadow: 0 0 15px #00c8ff;
+}
+
+/* ===============================
+   CATEGORY TITLE
+=============================== */
+.category-title {
+    margin: 40px 10px 20px;
+    font-size: 22px;
+    color: #7ddcff;
+    text-shadow: 0 0 8px #00c8ff;
+}
+
+/* ===============================
+   CARDS GRID (BODY SCROLLS)
+=============================== */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 10px 10px 30px;
+}
+
+/* ===============================
+   ANIMAL CARD
+=============================== */
+.animal-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.06);
+    border: 2px solid rgba(0, 200, 255, 0.7);
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.4);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 1;
+}
+
+/* ===============================
+   GLOW EFFECT
+=============================== */
+.animal-card:hover {
+    transform: scale(1.08);
+    box-shadow:
+        0 0 25px rgba(0, 200, 255, 1),
+        0 0 50px rgba(0, 200, 255, 0.9),
+        0 0 80px rgba(0, 200, 255, 0.6);
+    z-index: 10;
+}
+
+/* ===============================
+   IMAGE
+=============================== */
+.animal-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+/* ===============================
+   NAME
+=============================== */
+.animal-card h2,
+.animal-card h3 {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #e9faff;
+    letter-spacing: 1px;
+}

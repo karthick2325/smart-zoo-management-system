@@ -1,0 +1,74 @@
+/* ===============================
+   CHANGE STATUS BUTTON STYLING
+   =============================== */
+
+.actions form {
+    display: inline-block;
+    margin: 8px;
+}
+
+/* Default Button */
+.actions button {
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(135deg, #1f8ef1, #0d6efd);
+    box-shadow: 0 0 18px rgba(31, 142, 241, 0.45);
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.actions button:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 0 26px rgba(31, 142, 241, 0.75);
+}
+
+/* Click */
+.actions button:active {
+    transform: scale(0.95);
+}
+
+/* ===============================
+   STATUS INDICATOR COLORS
+   =============================== */
+
+.status {
+    margin: 16px auto;
+    padding: 10px 22px;
+    width: fit-content;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* ON DUTY */
+.status.on {
+    color: #00ff9d;
+    background: rgba(0, 255, 157, 0.15);
+    box-shadow: 0 0 20px rgba(0, 255, 157, 0.65);
+}
+
+/* OFF DUTY */
+.status.off {
+    color: #ff5f5f;
+    background: rgba(255, 95, 95, 0.15);
+    box-shadow: 0 0 20px rgba(255, 95, 95, 0.65);
+}
+
+/* ===============================
+   DANGER BUTTON (REMOVE STAFF)
+   =============================== */
+
+.actions .danger {
+    background: linear-gradient(135deg, #ff4d4d, #c82333);
+    box-shadow: 0 0 18px rgba(255, 77, 77, 0.6);
+}
+
+.actions .danger:hover {
+    box-shadow: 0 0 28px rgba(255, 77, 77, 0.85);
+}

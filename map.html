@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoo Map</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0b1f2a;
+color:white;
+display:flex;
+justify-content:center;
+}
+
+.container{
+width:95%;
+max-width:1400px;
+margin-top:20px;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+padding:15px 25px;
+border:2px solid #00e1ff;
+border-radius:12px;
+box-shadow:0 0 20px #00e1ff44;
+margin-bottom:20px;
+}
+
+.welcome{
+font-size:18px;
+}
+
+.title{
+font-size:24px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.map-box{
+position:relative;
+border:2px solid #00e1ff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 0 25px #00e1ff55;
+}
+
+.map-image{
+width:100%;
+display:block;
+}
+
+.label{
+position:absolute;
+background:rgba(0,0,0,0.7);
+border:2px solid #00e1ff;
+border-radius:25px;
+padding:6px 15px;
+font-size:14px;
+box-shadow:0 0 10px #00e1ff;
+transition:0.3s;
+cursor:pointer;
+}
+
+.label:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00e1ff;
+}
+
+.savannah{
+top:18%;
+left:36%;
+}
+
+.aviary{
+top:25%;
+right:30%;
+}
+
+.reptile{
+top:35%;
+right:15%;
+}
+
+.elephant{
+top:48%;
+left:25%;
+}
+
+.food{
+bottom:20%;
+left:48%;
+}
+
+.mammals{
+top:48%;
+right:23%;
+}
+
+.bottom-nav{
+display:flex;
+justify-content:center;
+gap:120px;
+margin-top:20px;
+}
+
+.nav-item{
+text-align:center;
+cursor:pointer;
+opacity:0.8;
+}
+
+.nav-item img{
+width:30px;
+margin-bottom:5px;
+}
+
+.nav-item:hover{
+opacity:1;
+transform:scale(1.1);
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+<span class="welcome">Welcome, Visitor</span>
+<span class="title">ZOO MAP</span>
+</div>
+
+<div class="map-box">
+
+<img src="images/mapp.png" class="map-image">
+
+<div class="label savannah">African Savannah</div>
+<div class="label aviary">Bird Aviary</div>
+<div class="label reptile">Reptile House</div>
+<div class="label elephant">Elephant Enclosure</div>
+<div class="label food">Food Court</div>
+<div class="label mammals">Small Mammals</div>
+
+</div>
+
+<div class="bottom-nav">
+
+<div class="nav-item" onclick="goHome()">
+<img src="images/icons/home.png">
+<p>HOME</p>
+</div>
+
+<div class="nav-item" onclick="goTickets()">
+<img src="images/icons/ticket.png">
+<p>TICKETS</p>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function goHome(){
+window.location.href="index.html";
+}
+
+function goTickets(){
+window.location.href="ticket.php";
+}
+
+</script>
+
+</body>
+</html>

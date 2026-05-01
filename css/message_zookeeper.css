@@ -1,0 +1,82 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:url("../images/zoo_bg.png") no-repeat center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.message-container{
+    width:450px;
+    background:rgba(0,0,0,0.55);
+    border:1px solid rgba(0,255,255,0.5);
+    border-radius:15px;
+    padding:25px;
+    backdrop-filter: blur(8px);
+    box-shadow:0 0 20px rgba(0,255,255,0.3);
+}
+
+.message-container h2{
+    text-align:center;
+    margin-bottom:15px;
+    color:#00ffff;
+}
+
+.message-container label{
+    display:block;
+    margin-top:10px;
+    color:#ffffff;
+    font-size:14px;
+}
+
+.message-container select,
+.message-container textarea{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    border-radius:6px;
+    border:none;
+    outline:none;
+}
+
+.message-container textarea{
+    resize:none;
+}
+
+.message-container button{
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#00ffff;
+    color:#000;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.message-container button:hover{
+    background:#00cccc;
+}
+
+.back-btn{
+    display:block;
+    text-align:center;
+    margin-top:12px;
+    color:#00ffff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.msg{
+    text-align:center;
+    margin-bottom:10px;
+    color:#00ff99;
+}

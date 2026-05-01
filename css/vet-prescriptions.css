@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =====================
+   BODY – BACKGROUND (FIXED)
+===================== */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("../images/zoo_bg.png") no-repeat center center / cover;
+
+    /* ✅ FIX: background stays fixed */
+    background-attachment: fixed;
+
+    color: #ffffff;
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 30px;
+    margin: 20px;
+    border-radius: 18px;
+
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(63,255,216,0.7);
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-left i {
+    font-size: 34px;
+    color: #3fffd8;
+}
+
+.header-left h2 {
+    font-size: 20px;
+}
+
+.header-left p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.header-right button {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid #3fffd8;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-right button:hover {
+    background: #3fffd8;
+    color: #000;
+}
+
+/* =====================
+   FORM CONTAINER
+===================== */
+.form-container {
+    margin: 30px;
+    padding: 25px;
+    border-radius: 20px;
+
+    background: rgba(0,0,0,0.30);
+    border: 1px solid rgba(63,255,216,0.6);
+
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+}
+
+.form-container h3 {
+    margin-bottom: 20px;
+    color: #3fffd8;
+}
+
+/* FORM */
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-row input,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(0,0,0,0.35);
+    color: #fff;
+    outline: none;
+}
+
+textarea {
+    margin-bottom: 15px;
+    resize: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+/* SAVE BUTTON */
+.btn-save {
+    padding: 12px;
+    width: 100%;
+    border-radius: 30px;
+    border: none;
+    background: #3fffd8;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-save:hover {
+    background: #2be6c3;
+}
+
+/* =====================
+   TABLE CONTAINER
+===================== */
+.table-container {
+    margin: 30px;
+    padding: 25px;
+    border-radius: 20px;
+
+    background: rgba(0,0,0,0.30);
+    border: 1px solid rgba(63,255,216,0.6);
+
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+}
+
+.table-container h3 {
+    margin-bottom: 15px;
+    color: #3fffd8;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: rgba(0,0,0,0.45);
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    color: #3fffd8;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(63,255,216,0.6);
+}
+
+td {
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* STATUS */
+.active {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.completed {
+    color: #4cff4c;
+    font-weight: bold;
+}
+
+/* ROW HOVER */
+tbody tr:hover {
+    background: rgba(63,255,216,0.08);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    th, td {
+        font-size: 12px;
+        padding: 10px;
+    }
+}

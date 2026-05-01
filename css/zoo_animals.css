@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    background: url("../images/animals/zoo_bg.png")
+        no-repeat center center / cover;
+    background-attachment: fixed;
+
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.bg-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 15, 30, 0.75);
+    z-index: 0;
+}
+
+.dashboard {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+    color: #ffffff;
+}
+
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    color: #d6f4ff;
+    text-shadow: 0 0 15px #00c8ff;
+}
+
+.category-title {
+    margin: 40px 10px 20px;
+    font-size: 22px;
+    color: #7ddcff;
+    text-shadow: 0 0 8px #00c8ff;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 10px 10px 30px;
+}
+
+.animal-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.06);
+    border: 2px solid rgba(0, 200, 255, 0.7);
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.4);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.animal-card:hover {
+    transform: scale(1.08);
+    box-shadow:
+        0 0 25px rgba(0, 200, 255, 1),
+        0 0 50px rgba(0, 200, 255, 0.9),
+        0 0 80px rgba(0, 200, 255, 0.6);
+}
+
+.animal-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.animal-card h3 {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #e9faff;
+    letter-spacing: 1px;
+}
+
+/* VIEW DETAILS BUTTON */
+
+.view-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 14px;
+    font-size: 13px;
+    background: #3498db;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.view-btn:hover {
+    background: #217dbb;
+}

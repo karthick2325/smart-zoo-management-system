@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Zoo background for full page */
+body{
+    font-family: Arial, sans-serif;
+    height:100vh;
+    background: url("../images/animals/zoo_bg.png") no-repeat center center/cover;
+    overflow:hidden;
+}
+
+/* Main container */
+.container{
+    height:100%;
+    padding:15px;
+    background: rgba(0,0,20,0.65);   /* dark glass layer */
+}
+
+/* Header */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 25px;
+    border:2px solid #00eaff;
+    border-radius:15px;
+    background: rgba(0, 20, 40, 0.6);
+    color:#9eefff;
+    font-size:18px;
+    box-shadow:0 0 25px #00eaff;
+}
+
+.title{
+    font-size:26px;
+    color:white;
+    letter-spacing:2px;
+    text-shadow:0 0 12px #00eaff;
+}
+
+/* Map box */
+.map-box{
+    position:relative;
+    margin-top:15px;
+    width:100%;
+    height:65vh;
+    border:2px solid #00eaff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 30px #00eaff;
+}
+
+/* Map image FULL COVER */
+.map-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center;
+}
+
+/* Labels */
+.label{
+    position:absolute;
+    padding:6px 14px;
+    background: rgba(0,0,0,0.6);
+    border:1px solid #00eaff;
+    border-radius:10px;
+    color:white;
+    font-size:14px;
+    box-shadow:0 0 10px #00eaff;
+    cursor:pointer;
+}
+
+.label:hover{
+    background: rgba(0, 200, 255, 0.3);
+    box-shadow:0 0 20px #00eaff;
+}
+
+/* Adjust these positions to match your map */
+.savannah { top:28%; left:22%; }
+.aviary   { top:23%; left:63%; }
+.reptile  { top:38%; left:75%; }
+.elephant { top:60%; left:18%; }
+.food     { top:72%; left:48%; }
+.mammals  { top:55%; left:70%; }
+
+/* Bottom navigation */
+.bottom-nav{
+    position:absolute;
+    bottom:10px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:100px;
+}
+
+.nav-item{
+    text-align:center;
+    color:white;
+    position:relative;
+    cursor:pointer;
+}
+
+.nav-item img{
+    width:42px;
+}
+
+.nav-item p{
+    margin-top:5px;
+    font-size:12px;
+}
+
+.nav-item.active{
+    color:#00eaff;
+}
+
+/* Ticket badge */
+.badge{
+    position:absolute;
+    top:-6px;
+    right:6px;
+    background:red;
+    color:white;
+    font-size:10px;
+    padding:2px 6px;
+    border-radius:50%;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visitor Registration</title>
+
+    <!-- REGISTER CSS -->
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+    <div class="panel">
+
+        <!-- VISITOR ICON -->
+        <div class="visitor-logo">🧍‍♂️🧍‍♀️</div>
+
+        <!-- TITLE -->
+        <div class="admin-title">VISITOR REGISTER</div>
+
+        <!-- REGISTER FORM -->
+        <form action="php/register.php" method="POST">
+
+            <input type="text" 
+                   name="name" 
+                   placeholder="FULL NAME" 
+                   required>
+
+            <input type="email" 
+                   name="email" 
+                   placeholder="EMAIL" 
+                   required>
+
+            <!-- MOBILE NUMBER FIELD (ADDED) -->
+            <input type="text" 
+                   name="phone" 
+                   placeholder="MOBILE NUMBER" 
+                   required
+                   pattern="[0-9]{10}"
+                   maxlength="10">
+
+            <input type="password" 
+                   name="password" 
+                   placeholder="PASSWORD" 
+                   required>
+
+            <button type="submit" class="btn">REGISTER</button>
+
+        </form>
+
+        <!-- BACK TO LOGIN -->
+        <div class="register-text" onclick="window.location.href='login.php'">
+            Already have an account? Login
+        </div>
+
+    </div>
+
+</body>
+</html>

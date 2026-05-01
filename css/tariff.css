@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Lock page – no scroll */
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Background */
+body {
+    background: url("../images/zoo_bg.png") no-repeat center center / cover;
+}
+
+/* Overlay */
+.overlay {
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Title */
+.title {
+    color: #c9f7ff;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+/* Glass table container */
+.glass-table {
+    width: 95%;
+    max-width: 1100px;
+    height: 78vh;                /* 🔥 FIXED HEIGHT */
+    padding: 18px;
+    border-radius: 18px;
+
+    background: rgba(0, 180, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border: 2px solid rgba(0, 234, 255, 0.5);
+    box-shadow: 0 0 35px rgba(0, 234, 255, 0.4);
+
+    overflow-y: auto;            /* ✅ INTERNAL SCROLL */
+    overflow-x: hidden;
+}
+
+/* Custom scrollbar (modern look) */
+.glass-table::-webkit-scrollbar {
+    width: 6px;
+}
+
+.glass-table::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.glass-table::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #00eaff, #007bff);
+    border-radius: 10px;
+}
+
+/* Table header */
+.table-header {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    color: #ffffff;
+    border-bottom: 2px solid rgba(0, 234, 255, 0.5);
+    text-shadow: 0 0 8px #00eaff;
+    position: sticky;            /* 🔥 STICKY HEADER */
+    top: 0;
+    background: rgba(0, 40, 60, 0.85);
+    z-index: 2;
+}
+
+/* Section titles */
+.section {
+    margin-top: 12px;
+    padding: 6px 8px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #00eaff;
+    text-shadow: 0 0 8px #00eaff;
+    border-bottom: 1px solid rgba(0, 234, 255, 0.3);
+    position: sticky;
+    top: 40px;                   /* stays under header */
+    background: rgba(0, 40, 60, 0.7);
+    z-index: 1;
+}
+
+/* Rows */
+.row {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    padding: 6px 8px;
+    font-size: 13px;
+    color: #e8faff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.row div:last-child {
+    text-align: right;
+    font-weight: bold;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .title {
+        font-size: 22px;
+    }
+
+    .table-header,
+    .row {
+        grid-template-columns: 1fr;
+        font-size: 12px;
+    }
+
+    .row div:last-child {
+        text-align: left;
+    }
+
+    .glass-table {
+        height: 82vh;
+    }
+}

@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),
+        url("../images/zoo_bg.png") no-repeat center/cover;
+    color:#e9f8ff;
+}
+
+/* GLASS */
+.glass{
+    background:rgba(8,18,30,0.75);
+    border:1px solid rgba(0,180,255,0.5);
+    border-radius:12px;
+    backdrop-filter:blur(12px);
+    box-shadow:0 0 25px rgba(0,150,255,0.4);
+}
+
+/* CONTAINER */
+.report-container{
+    width:95%;
+    max-width:1000px;
+    margin:30px auto;
+    padding:20px;
+}
+
+/* HEADER */
+.report-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#002a44;
+    padding:12px;
+    border-radius:10px;
+}
+
+.report-header h2{
+    color:#66ffff;
+}
+
+.close-btn{
+    background:transparent;
+    border:1px solid #66ffff;
+    color:#66ffff;
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+/* ANIMAL INFO */
+.animal-info{
+    display:grid;
+    grid-template-columns:100px 1fr;
+    gap:15px;
+    padding:15px;
+    margin-top:10px;
+}
+
+.animal-info img{
+    width:90px;
+    height:90px;
+    border-radius:10px;
+    border:2px solid #66ffff;
+}
+
+/* HISTORY */
+.timeline{
+    list-style:none;
+}
+.timeline li{
+    padding:6px 0;
+    border-left:2px solid #66ffff;
+    padding-left:10px;
+}
+
+/* UPDATE FORM */
+.update-form{
+    margin-top:10px;
+}
+
+.update-form label{
+    font-size:12px;
+}
+
+.update-form input,
+.update-form select,
+.update-form textarea{
+    width:100%;
+    padding:6px;
+    margin:6px 0 12px;
+    background:#001b2d;
+    color:white;
+    border:1px solid #66ffff;
+    border-radius:6px;
+}
+
+.update-form button{
+    background:#00ffff;
+    border:none;
+    color:black;
+    padding:8px 20px;
+    border-radius:20px;
+    font-weight:bold;
+    cursor:pointer;
+}

@@ -1,0 +1,234 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center;
+    background-size:cover;
+    height:100vh;
+    color:#eaffff;
+}
+
+/* MAIN */
+.dashboard{
+    width:96%;
+    height:96vh;
+    margin:2vh auto;
+    padding:12px;
+    border:2px solid #66ffff;
+    border-radius:20px;
+    background:rgba(0,40,80,0.35);
+    box-shadow:0 0 40px #66ffff;
+    overflow-y:auto;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+    border:1px solid #66ffff;
+    border-radius:14px;
+    background:rgba(0,80,150,0.35);
+}
+.user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.user img{width:50px;}
+.user span{font-size:11px;color:#9ff;}
+.header h2{font-size:20px;}
+
+/* STATUS */
+.status-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+    margin:12px 0;
+}
+.status-box{
+    text-align:center;
+    padding:12px;
+    border:1px solid #66ffff;
+    border-radius:14px;
+    background:rgba(0,100,180,0.35);
+    box-shadow:0 0 12px rgba(0,255,255,0.4);
+}
+.green{border-color:#3cff8f;}
+.yellow{border-color:#ffd84d;}
+
+/* CARDS */
+.section-title{
+    margin:10px 0;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+.animal-card{
+    display:flex;
+    gap:10px;
+    padding:10px;
+    border:1px solid #66ffff;
+    border-radius:14px;
+    background:rgba(0,80,150,0.35);
+}
+.animal-card img{
+    width:80px;
+    height:60px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.animal-card h4{font-size:14px;}
+.animal-card p{font-size:12px;}
+.animal-card button{
+    margin-top:4px;
+    background:transparent;
+    border:1px solid #66ffff;
+    color:#fff;
+    padding:4px 12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+.animal-card button:hover{
+    box-shadow:0 0 12px #66ffff;
+}
+
+/* TAGS */
+.tag{
+    display:inline-block;
+    padding:3px 8px;
+    border-radius:8px;
+    font-size:10px;
+    margin-top:4px;
+}
+.tag.green{background:#3cff8f;color:#003;}
+.tag.red{background:#ff4d4d;color:#300;}
+.tag.yellow{background:#ffd84d;color:#330;}
+
+/* UPDATES */
+.updates-section{
+    position:relative;
+    z-index:5;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    padding:8px;
+    text-align:center;
+    border-bottom:1px solid rgba(102,255,255,0.4);
+}
+.update-btn{
+    background:transparent;
+    border:1px solid #66ffff;
+    color:#fff;
+    padding:4px 12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+.update-btn:hover{
+    box-shadow:0 0 12px #66ffff;
+}
+.main-update{
+    text-align:right;
+    margin-top:10px;
+    position:relative;
+    z-index:10;
+}
+
+.main-update button{
+    background:transparent;
+    border:2px solid #66ffff;
+    color:#ffffff;
+    padding:12px 30px;
+    font-size:16px;
+    border-radius:14px;
+    cursor:pointer;
+    position:relative;
+    z-index:15;
+    transition:0.3s ease;
+    pointer-events:auto;
+}
+
+/* Hover / Click Glow */
+.main-update button:hover{
+    box-shadow:0 0 25px #66ffff, 0 0 40px #66ffff;
+    transform:scale(1.05);
+}
+
+.main-update button:active{
+    box-shadow:0 0 10px #66ffff;
+    transform:scale(0.98);
+}
+
+
+/* BOTTOM BAR */
+.bottom-bar{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    margin-top:12px;
+}
+.bottom-bar img{width:48px;}
+.bottom-bar p{text-align:center;font-size:12px;}
+.bottom-bar div:hover{
+    filter:drop-shadow(0 0 15px #66ffff);
+}
+
+/* ===============================
+   BOTTOM ICON NAVIGATION
+================================ */
+
+.bottom-bar{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:70px;
+    margin-top:18px;
+    padding:10px 0;
+}
+
+.bottom-bar div{
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.bottom-bar img{
+    width:46px;
+    height:46px;
+    transition:0.3s ease;
+}
+
+.bottom-bar p{
+    margin-top:4px;
+    font-size:12px;
+    color:#bffcff;
+}
+
+/* Hover Glow */
+.bottom-bar div:hover img{
+    transform:scale(1.15);
+    filter:drop-shadow(0 0 18px #66ffff);
+}
+
+/* Active Page */
+.bottom-bar .active img{
+    filter:drop-shadow(0 0 22px #00ffff);
+}
+
+.bottom-bar .active p{
+    color:#00ffff;
+    font-weight:bold;
+}
+

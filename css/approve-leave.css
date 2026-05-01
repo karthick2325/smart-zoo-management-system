@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    min-height:100vh;
+    background:
+        radial-gradient(circle at top, rgba(0,180,255,0.15), transparent 40%),
+        url("../images/zoo_bg.png") no-repeat center center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+}
+
+/* DARK OVERLAY */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+    z-index:-1;
+}
+
+/* GLASS BASE */
+.glass{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(18px);
+    border-radius:18px;
+    padding:26px;
+    border:1px solid rgba(0,200,255,0.4);
+    box-shadow:
+        0 0 18px rgba(0,180,255,0.8),
+        inset 0 0 12px rgba(0,180,255,0.35);
+    width:420px;
+}
+
+/* BOX */
+.leave-box h2{
+    text-align:center;
+    margin-bottom:14px;
+    color:#7fdfff;
+}
+
+.leave-box .name{
+    text-align:center;
+    margin-bottom:14px;
+    font-size:14px;
+    color:#cfefff;
+}
+
+/* LEAVE INFO */
+.leave-info{
+    background:rgba(0,0,0,0.35);
+    border-radius:12px;
+    padding:14px;
+    margin-bottom:18px;
+    line-height:1.6;
+    font-size:14px;
+}
+
+/* BUTTONS */
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:25px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* APPROVE */
+button.approve{
+    background:linear-gradient(135deg,#00ff9d,#00c27a);
+    color:#003;
+    box-shadow:0 0 12px rgba(0,255,157,0.8);
+}
+
+button.approve:hover{
+    transform:scale(1.05);
+}
+
+/* REJECT */
+button.reject{
+    background:linear-gradient(135deg,#ff5c5c,#c0392b);
+    color:#fff;
+    box-shadow:0 0 12px rgba(255,80,80,0.8);
+}
+
+button.reject:hover{
+    transform:scale(1.05);
+}
+
+/* CANCEL */
+.buttons a{
+    flex:1;
+    text-align:center;
+    padding:10px;
+    border-radius:25px;
+    text-decoration:none;
+    background:rgba(120,120,120,0.4);
+    border:1px solid #aaa;
+    color:#fff;
+}

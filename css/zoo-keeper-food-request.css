@@ -1,0 +1,263 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center fixed;
+    background-size:cover;
+    min-height:100vh;
+    color:#e9fcff;
+}
+
+/* MAIN CONTAINER */
+.dashboard{
+    width:96%;
+    min-height:96vh;
+    margin:2vh auto;
+    padding:18px;
+    border:2px solid #66ffff;
+    border-radius:20px;
+    background:rgba(0,20,40,0.35);
+    box-shadow:0 0 35px rgba(0,255,255,0.8);
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 20px;
+    border:1.5px solid #6ef6ff;
+    border-radius:16px;
+    background:rgba(0,40,80,0.35);
+}
+
+.user{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.user img{
+    width:42px;
+    height:42px;
+}
+
+.user h3{
+    font-size:15px;
+}
+
+.user p{
+    font-size:12px;
+    color:#9ff;
+}
+
+.header h1{
+    font-size:20px;
+    letter-spacing:1px;
+}
+
+/* FORM AREA */
+.form-area{
+    width:70%;
+    margin:35px auto 20px auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* FIELD */
+.field{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.field label{
+    width:25%;
+    font-size:14px;
+    color:#9ff;
+}
+
+/* INPUTS */
+.field select,
+.field textarea,
+.quantity-box input{
+    width:70%;
+    padding:10px 12px;
+    background:rgba(0,60,120,0.25);
+    border:1.5px solid #6ef6ff;
+    border-radius:12px;
+    color:#e9fcff;
+    outline:none;
+}
+
+.field textarea{
+    resize:none;
+}
+
+/* QUANTITY BOX */
+.quantity-box{
+    display:flex;
+    align-items:center;
+    width:70%;
+    gap:6px;
+}
+
+.quantity-box input{
+    width:80%;
+}
+
+.quantity-box span{
+    font-size:14px;
+    color:#9ff;
+}
+
+/* SEND BUTTON */
+.send-btn-area{
+    text-align:center;
+    margin-top:20px;
+}
+
+.send-btn{
+    background:#ff3b3b;
+    border:none;
+    padding:14px 45px;
+    border-radius:30px;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    box-shadow:0 0 25px #ff3b3b;
+    transition:0.3s;
+}
+
+.send-btn:hover{
+    box-shadow:0 0 40px #ff0000;
+    transform:scale(1.05);
+}
+
+/* RECENT REQUESTS */
+.recent-requests{
+    margin-top:25px;
+    border:1px solid #66ffff;
+    border-radius:14px;
+    padding:12px;
+    background:rgba(0,40,90,0.35);
+}
+
+.recent-requests h3{
+    margin-bottom:10px;
+    color:#9ff;
+}
+
+/* REQUEST BOX */
+.request-box{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+    align-items:center;
+    padding:10px;
+    margin-bottom:8px;
+    border:1px solid #66ffff;
+    border-radius:10px;
+    background:rgba(0,20,50,0.45);
+    font-size:13px;
+    transition:0.3s;
+}
+
+.request-box:hover{
+    box-shadow:0 0 15px #66ffff;
+}
+
+/* STATUS COLORS */
+.high{
+    color:#ff6b6b;
+    font-weight:bold;
+}
+
+.medium{
+    color:#ffd84d;
+    font-weight:bold;
+}
+
+.low{
+    color:#4db8ff;
+    font-weight:bold;
+}
+
+.progress{
+    color:#ffd84d;
+    font-weight:bold;
+}
+
+.done{
+    color:#3cff8f;
+    font-weight:bold;
+}
+
+/* BOTTOM NAV */
+.bottom-nav{
+    display:flex;
+    justify-content:center;
+    gap:70px;
+    margin-top:20px;
+    padding-top:12px;
+    border-top:1px solid rgba(110,246,255,0.6);
+}
+
+.bottom-nav a{
+    text-align:center;
+    color:#e9fcff;
+    text-decoration:none;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.bottom-nav img{
+    width:34px;
+    height:34px;
+    filter:drop-shadow(0 0 8px #6ef6ff);
+}
+
+.bottom-nav p{
+    font-size:11px;
+    margin-top:4px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .form-area{
+        width:95%;
+    }
+
+    .field{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .field label{
+        width:100%;
+        margin-bottom:5px;
+    }
+
+    .field select,
+    .field textarea,
+    .quantity-box{
+        width:100%;
+    }
+
+    .request-box{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:4px;
+    }
+
+    .header{
+        flex-direction:column;
+        gap:8px;
+        text-align:center;
+    }
+}

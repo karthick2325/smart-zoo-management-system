@@ -1,0 +1,312 @@
+html{
+    height:100%;
+    overflow-x:hidden;
+}
+
+body{
+    height:100%;
+    margin:0;
+    position: relative;
+    background-attachment: fixed;   /* THIS IS IMPORTANT */
+}
+
+html, body, .main-container{
+    transform: none !important;
+    filter: none !important;
+    perspective: none !important;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: url("../images/animals/zoo_bg.png") no-repeat center center/cover;
+    min-height:100vh;
+    color:white;
+}
+
+.main-container{
+    background: rgba(10,20,40,0.75);
+    padding:25px;
+}
+
+/* HEADER - Bigger */
+/* HEADER - remove box glow */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 30px;
+    background: rgba(0,0,0,0.45);
+    border-radius:20px;
+    font-size:18px;
+    box-shadow: none;   /* removed */
+}
+
+
+/* Logo glowing text */
+/* Logo – White color, no glow */
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:white;
+    text-shadow:none;   /* remove glow */
+}
+
+
+/* Menu text */
+header nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    padding:8px 14px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+/* Menu letters glow on hover only */
+header nav a:hover{
+    color:#00d9ff;
+    text-shadow: 0 0 10px #00d9ff,
+                 0 0 20px #00d9ff;
+    background: transparent;
+    box-shadow:none;
+}
+
+
+
+/* HERO */
+.hero{
+    margin-top:40px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:40px;
+    line-height:1.4;
+}
+
+/* Buttons */
+/* Book Tickets Button - No inside color */
+.btn{
+    padding:12px 25px;
+    border:2px solid #00d9ff;
+    border-radius:30px;
+    background: transparent;   /* removed inside color */
+    color:#00d9ff;
+    margin-right:10px;
+    cursor:pointer;
+    transition: box-shadow 0.2s ease;
+    box-shadow:none;
+}
+
+/* Hover glow */
+.btn:hover{
+    box-shadow: 0 0 15px rgba(0,217,255,0.8);
+}
+
+/* Click glow */
+.btn:active{
+    box-shadow: 0 0 30px rgba(0,217,255,1);
+}
+
+/* Remove browser focus outline */
+.btn:focus{
+    outline:none;
+}
+
+
+
+/* CENTER ANIMAL CARDS */
+.animal-cards{
+    display:flex;
+    justify-content:center;   /* CENTER */
+    gap:25px;
+    margin-top:30px;
+}
+
+/* Card design with glow */
+.card{
+    background: rgba(255,255,255,0.12);
+    border-radius:20px;
+    padding:12px;
+    width:190px;
+    text-align:center;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    margin-top:-8px;
+    box-shadow: 0 0 25px rgba(0,217,255,0.9);
+}
+
+
+.card img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.card p{
+    margin-top:8px;
+    font-weight:bold;
+}
+
+/* STATS */
+.stats{
+    margin-top:50px;
+    text-align:center;
+}
+
+.stats h2{
+    margin-bottom:20px;
+}
+
+.stats-box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.stat{
+    background: rgba(255,255,255,0.15);
+    padding:25px;
+    border-radius:20px;
+    width:160px;
+    text-align:center;
+    font-size:22px;
+    transition:0.3s;
+}
+
+.stat:hover{
+    box-shadow: 0 0 20px rgba(0,217,255,0.8);
+}
+
+.stat span{
+    display:block;
+    font-size:12px;
+    opacity:0.8;
+}
+
+/* Main row */
+.animals-main{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:25px;
+    margin-top:40px;
+}
+
+/* Side panels (Zoo Map + Contact) */
+/* Make side boxes smaller */
+.small-panel{
+    width:190px;          /* reduced width */
+    padding:12px;         /* less padding */
+}
+
+/* Zoo Map Image */
+.zoo-map-img{
+    width:100%;
+    height:100px;         /* small height */
+    object-fit:cover;
+    border-radius:10px;
+    margin:8px 0;
+    border:1px solid #00d9ff;
+}
+
+/* Reduce text size */
+.side-panel p{
+    font-size:11px;
+}
+
+/* Reduce button size */
+.map-btn, .send-btn{
+    padding:6px 12px;
+    font-size:12px;
+}
+
+/* COMMON FLOATING BOX STYLE */
+#zooMapFixed,
+#contactFixed{
+    position: fixed !important;
+    bottom: 20px !important;
+    width: 240px;
+    background: rgba(20,25,40,0.95);
+    padding: 15px;
+    border-radius: 16px;
+    color: white;
+    z-index: 99999999;
+    border: 1px solid rgba(0,217,255,0.4);
+
+    /* no glow by default */
+    box-shadow: none !important;
+}
+
+/* Left side */
+#zooMapFixed{
+    left: 20px !important;
+}
+
+/* Right side */
+#contactFixed{
+    right: 20px !important;
+    height: 280px;
+}
+
+/* Zoo map image */
+#zooMapFixed img{
+    width:100%;
+    height:110px;
+    object-fit:cover;
+    border-radius:10px;
+    border:1px solid rgba(0,217,255,0.5);
+    margin:8px 0;
+}
+
+/* Buttons */
+#zooMapFixed button,
+#contactFixed button{
+    width:100%;
+    margin-top:8px;
+    padding:8px;
+    background: transparent;
+    border:2px solid #00d9ff;
+    border-radius:14px;
+    color:#00d9ff;
+    cursor:pointer;
+}
+
+/* Input */
+#contactFixed input{
+    width:100%;
+    padding:7px;
+    margin-top:6px;
+    border-radius:10px;
+    background:transparent;
+    border:1px solid rgba(0,217,255,0.5);
+    color:white;
+}
+
+/* Glow only on hover */
+#zooMapFixed:hover,
+#contactFixed:hover{
+    box-shadow: 0 0 25px #00d9ff !important;
+}
+
+/* Strong glow on click */
+#zooMapFixed:active,
+#contactFixed:active{
+    box-shadow: 0 0 40px #00d9ff !important;
+}
+
+
+
+
+
+

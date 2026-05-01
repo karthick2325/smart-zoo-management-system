@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    overflow:hidden;   /* 🔴 No scrolling */
+    font-family:Arial, sans-serif;
+}
+
+/* Zoo background */
+body{
+    background:url("../images/zoo_bg.png") no-repeat center center fixed;
+    background-size:cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Ticket container */
+#ticket-container{
+    position:relative;
+    width:1050px;              /* slightly smaller */
+    max-width:95%;
+}
+
+/* Ticket image */
+#ticket-bg{
+    width:100%;
+    border-radius:12px;
+}
+
+/* Overlay text */
+.text{
+    position:absolute;
+    color:#7ffcff;
+    font-size:20px;            /* slightly reduced */
+    font-weight:bold;
+    text-shadow:0 0 12px #00f2ff;
+}
+
+/* Perfect alignment (you can fine tune 2–5px if needed) */
+.name   { top:250px; left:0px; text-align:center; width:400px; }
+.date   { top:250px; left:500px; text-align:center; width:400px; }
+
+.adult  { top:290px; left:165px; }
+.child  { top:290px; left:400px; }
+.senior { top:290px; left:650px; }
+
+.tier   { top:360px; left:150px; }
+.total  { top:360px; left:650px; }
+
+/* Download button – transparent glow style */
+.download-btn{
+    margin:0;
+    padding:10px 26px;
+    font-size:15px;
+    font-weight:bold;
+    border:2px solid #00f2ff;
+    background:transparent;
+    color:#00f2ff;
+    cursor:pointer;
+    border-radius:8px;
+    transition:0.3s;
+    text-shadow:0 0 8px #00f2ff;
+}
+
+/* Glow only on hover */
+.download-btn:hover{
+    box-shadow:0 0 20px #00f2ff, 0 0 40px #00f2ff;
+}
+
+/* Home icon on ticket page */
+/* Bottom fixed action bar */
+.ticket-bottom-bar {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    z-index: 999;
+}
+
+/* Home icon */
+.home-icon {
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+    filter: drop-shadow(0 0 6px rgba(0,0,0,0.6));
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.home-icon:hover {
+    transform: scale(1.15);
+    opacity: 0.9;
+}
+
+

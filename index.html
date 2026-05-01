@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Zoo Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <div id="zooMapFixed">
+    <h3>🗺 Zoo Map</h3>
+    <img src="images/animals/map.png">
+    <button onclick="location.href='map.html'">Full Map</button>
+</div>
+
+    <div id="contactFixed">
+    <h3>📞 Contact & Support</h3>
+    <p>Phone: +91 98765 43210</p>
+    <p>Email: smartzoo@gmail.com</p>
+    <input type="text" placeholder="Message">
+    <button>SEND</button>
+    </div>
+
+
+<div class="main-container">
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🦁 Smart Zoo Management System</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="animals.php">Animals</a>
+            <a href="tariff.html">Tariff</a>
+            <a href="map.html">Zoo Map</a>
+            <a href="images.html">Images</a>
+            <a href="login.php">Login / Register</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Smart Zoo – <br> Experience Wildlife Smartly</h1>
+
+    <div class="buttons">
+        <!-- Book Tickets → go to login.html -->
+        <button class="btn" onclick="location.href='login.php'">
+            🎟 Book Tickets
+        </button>
+
+        <!-- View Animals → go to animals.html -->
+        <button class="btn outline" onclick="location.href='animals.php'">
+            🐾 View Animals
+        </button>
+    </div>
+
+    <div class="animals-main">
+
+
+    <!-- ANIMAL CARDS -->
+    <div class="animal-cards">
+        <div class="card">
+            <img src="images/animals/lion.png">
+            <p>King of the Jungle</p>
+        </div>
+
+        <div class="card">
+            <img src="images/animals/elephant.png">
+            <p>The Gentle Giant</p>
+        </div>
+
+        <div class="card">
+            <img src="images/animals/panda.png">
+            <p>Friendly Visitor</p>
+        </div>
+
+        <div class="card">
+            <img src="images/animals/giraffe.png">
+            <p>Tall Explorer</p>
+        </div>
+    </div>
+
+
+</div>
+
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+        <h2>Live Statistics / Highlights</h2>
+
+        <div class="stats-box">
+            <div class="stat">250+ <span>Animals</span></div>
+            <div class="stat">250+ <span>Daily Visitors</span></div>
+            <div class="stat">98% <span>Care Accuracy</span></div>
+            <div class="stat">100% <span>Online Booking</span></div>
+        </div>
+    </section>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

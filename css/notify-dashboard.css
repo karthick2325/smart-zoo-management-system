@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center;
+    background-size:cover;
+    min-height:100vh;
+    color:#fff;
+}
+
+.dashboard{
+    width:95%;
+    margin:20px auto;
+    padding:20px;
+    background:rgba(0,30,60,0.45);
+    border-radius:20px;
+    box-shadow:0 0 30px #66ffff;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    border:1px solid #66ffff;
+    border-radius:12px;
+    margin-bottom:20px;
+    background:rgba(0,80,150,0.3);
+}
+
+.user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.user img{
+    width:45px;
+}
+
+.header h1{
+    font-size:22px;
+}
+
+/* MESSAGE CARDS */
+.messages{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.message-card{
+    padding:15px;
+    border-radius:12px;
+    border:1px solid #66ffff;
+    background:rgba(0,60,120,0.35);
+}
+
+.message-card.unread{
+    box-shadow:0 0 15px #ffcc00;
+}
+
+.message-card.read{
+    opacity:0.7;
+}
+
+.message-card .top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+}
+
+.message-card .sender{
+    font-size:14px;
+    margin-bottom:8px;
+    color:#9ff;
+}
+
+.message-card .body{
+    margin-bottom:10px;
+    line-height:1.5;
+}
+
+.mark-btn{
+    display:inline-block;
+    padding:6px 12px;
+    border:1px solid #66ffff;
+    border-radius:8px;
+    text-decoration:none;
+    color:#fff;
+}
+
+.mark-btn:hover{
+    background:#66ffff;
+    color:#000;
+}
+
+.read-label{
+    font-size:13px;
+    color:#0f0;
+}
+
+/* BOTTOM NAV */
+.bottom-nav{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    margin-top:30px;
+}
+
+.bottom-nav a{
+    text-decoration:none;
+    text-align:center;
+    color:#fff;
+}
+
+.bottom-nav img{
+    width:40px;
+}

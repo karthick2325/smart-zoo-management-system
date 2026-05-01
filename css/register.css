@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    margin:0;
+    height:100vh;
+    background:url("../images/animals/zoo_bg.png") no-repeat center;
+    background-size:cover;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#ffffff;
+}
+
+
+/* MAIN PANEL */
+.panel{
+    width:360px;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(0, 0, 0, 0.45);
+    border:1.5px solid #00f6ff;
+    box-shadow:0 0 35px rgba(0,246,255,0.7);
+    backdrop-filter:blur(8px);
+    text-align:center;
+}
+
+
+/* TITLE */
+.panel h2{
+    text-align:center;
+    margin-bottom:20px;
+    font-size:24px;
+    color:#00f6ff;
+    letter-spacing:1px;
+}
+
+/* INPUTS */
+.panel input{
+    width:100%;
+    background:rgba(0,0,0,0.2);
+    border:1px solid rgba(0,246,255,0.4);
+    border-radius:10px;
+    padding:12px;
+    color:#ffffff;
+    margin-top:15px;
+    outline:none;
+    transition:0.3s;
+}
+
+.panel input::placeholder{
+    color:#9ffcff;
+}
+
+.panel input:focus{
+    box-shadow:0 0 12px rgba(0,246,255,0.9);
+    border-color:#00f6ff;
+}
+
+/* BUTTON */
+.panel button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:1.5px solid #00f6ff;
+    border-radius:12px;
+    background:rgba(0, 246, 255, 0.05);
+    color:#00f6ff;
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:2px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.panel button:hover{
+    background:rgba(0, 246, 255, 0.2);
+    box-shadow:0 0 20px #00f6ff;
+}
+
+/* OPTIONAL LINK */
+.register-text{
+    text-align:center;
+    font-size:12px;
+    margin-top:15px;
+    color:#7dfcff;
+    cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:420px){
+    .panel{
+        width:90%;
+    }
+}
+
+.visitor-logo{
+    font-size:36px;
+    color:#00f6ff;
+    margin-bottom:5px;
+    text-align:center;
+}
+
+.admin-title{
+    text-align:center;
+    font-size:22px;
+    margin:10px 0 20px;
+    font-family:'Audiowide', cursive;
+    color:#00f6ff;
+}
+

@@ -1,0 +1,226 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center;
+    background-size:cover;
+    height:100vh;
+    color:#eaffff;
+    overflow:hidden; /* PAGE NEVER SCROLLS */
+}
+
+/* ================= MAIN DASHBOARD ================= */
+.dashboard{
+    width:96%;
+    height:96vh;
+    margin:2vh auto;
+    border:2px solid #66ffff;
+    border-radius:22px;
+    background:rgba(0,30,60,0.35);
+    box-shadow:0 0 40px #66ffff;
+
+    display:flex;
+    flex-direction:column;
+    position:relative;
+    overflow:hidden;
+}
+
+/* ================= HEADER ================= */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    border:1px solid #66ffff;
+    border-radius:14px;
+    background:rgba(0,80,150,0.35);
+    flex-shrink:0;
+}
+
+.user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.user img{width:48px;}
+.user h3{font-size:16px;}
+.user span{font-size:12px;color:#9ff;}
+.header h2{font-size:22px;}
+
+/* ================= SCROLLABLE CONTENT ================= */
+/* 👇 THIS IS THE FIX */
+.dashboard-scroll{
+    flex:1;
+    overflow-y:auto;
+    padding:15px;
+    padding-bottom:120px; /* SPACE FOR BOTTOM BAR */
+}
+
+/* Neon Scrollbar */
+.dashboard-scroll::-webkit-scrollbar{
+    width:6px;
+}
+.dashboard-scroll::-webkit-scrollbar-track{
+    background:transparent;
+}
+.dashboard-scroll::-webkit-scrollbar-thumb{
+    background:#66ffff;
+    border-radius:10px;
+    box-shadow:0 0 10px #66ffff;
+}
+
+/* ================= STATUS ================= */
+.status-row{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    margin-bottom:15px;
+}
+.status-box{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px;
+    border:1px solid #66ffff;
+    border-radius:14px;
+    background:rgba(0,100,180,0.35);
+    box-shadow:0 0 15px rgba(0,255,255,.5);
+}
+.status-box img{
+    width:34px;
+    filter:drop-shadow(0 0 10px #66ffff);
+}
+
+/* ================= ACTION BUTTONS ================= */
+.actions{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-bottom:15px;
+}
+.actions button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:12px;
+    background:transparent;
+    border:1px solid #66ffff;
+    color:#fff;
+    border-radius:14px;
+    font-size:16px;
+    cursor:pointer;
+}
+.actions button img{width:24px;}
+.actions button:hover{box-shadow:0 0 25px #66ffff;}
+
+/* ================= USERS GRID ================= */
+.section-title{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.users-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.user-card{
+    border:1px solid #66ffff;
+    border-radius:14px;
+    padding:12px;
+    background:rgba(0,40,90,0.4);
+    text-align:center;
+}
+
+.user-top{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:8px;
+}
+
+.user-top img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.user-card h4{font-size:16px;}
+
+.badge{
+    display:inline-block;
+    padding:3px 10px;
+    border-radius:10px;
+    font-size:11px;
+    margin-top:4px;
+}
+
+.badge.admin{background:#ff4c4c;color:#fff;}
+.badge.regular{background:#4db8ff;color:#002;}
+
+.user-card p{
+    font-size:13px;
+    margin:3px 0;
+}
+
+.activity{
+    color:#9ff;
+    font-size:12px;
+}
+
+.user-card button{
+    margin-top:8px;
+    padding:6px 16px;
+    background:transparent;
+    border:1px solid #66ffff;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.user-card button:hover{
+    box-shadow:0 0 15px #66ffff;
+}
+
+/* ================= BOTTOM BAR (NOT AFFECTED) ================= */
+.bottom-bar{
+    position:absolute;
+    bottom:10px;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:120px;
+    z-index:50;
+    pointer-events:auto;
+}
+
+.bottom-bar div{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:80px;
+    cursor:pointer;
+}
+
+.bottom-bar img{
+    width:42px;
+    height:42px;
+}
+
+.bottom-bar p{
+    margin-top:5px;
+    font-size:12px;
+}
+
+.bottom-bar div:hover{
+    filter:drop-shadow(0 0 18px #66ffff);
+}

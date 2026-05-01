@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* 🌿 ZOO BACKGROUND */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0, 15, 35, 0.65), rgba(0, 15, 35, 0.65)),
+        url("../images/zoo_bg.png") no-repeat center center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🟦 GLASS CARD */
+.container {
+    width: 400px;
+    padding: 30px;
+    border-radius: 18px;
+
+    background: rgba(12, 30, 60, 0.4);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(0, 180, 255, 0.35);
+
+    box-shadow:
+        0 0 30px rgba(0, 180, 255, 0.5),
+        inset 0 0 25px rgba(0, 180, 255, 0.15);
+
+    color: #eaf6ff;
+}
+
+/* ✨ TITLE */
+.container h2 {
+    text-align: center;
+    margin-bottom: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #cfefff;
+    text-shadow: 0 0 12px rgba(0, 180, 255, 0.8);
+}
+
+/* ⚠ ERROR */
+.error {
+    text-align: center;
+    margin-bottom: 14px;
+    color: #ff9a9a;
+    font-size: 14px;
+}
+
+/* 🏷 LABEL */
+label {
+    display: block;
+    margin-top: 14px;
+    font-size: 14px;
+    color: #cfefff;
+}
+
+/* 🔲 INPUTS & SELECT */
+input,
+select {
+    width: 100%;
+    margin-top: 6px;
+    padding: 11px 12px;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(0, 180, 255, 0.35);
+
+    color: #ffffff;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* FIX DROPDOWN VISIBILITY */
+select option {
+    color: #000;
+}
+
+/* FOCUS GLOW */
+input:focus,
+select:focus {
+    border-color: #00c8ff;
+    box-shadow: 0 0 14px rgba(0, 200, 255, 0.8);
+}
+
+/* 🚀 BUTTON */
+button {
+    margin-top: 22px;
+    width: 100%;
+    padding: 13px;
+
+    background: linear-gradient(135deg, #00b7ff, #0066ff);
+    border: none;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    transition: 0.35s;
+
+    box-shadow:
+        0 0 18px rgba(0, 180, 255, 0.9),
+        0 0 35px rgba(0, 180, 255, 0.5);
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow:
+        0 0 28px rgba(0, 200, 255, 1),
+        0 0 45px rgba(0, 200, 255, 0.7);
+}
+
+/* BACK BUTTON */
+button.back {
+    background: transparent;
+    border: 1.5px solid #00b7ff;
+    color: #bfe9ff;
+    box-shadow: none;
+}
+
+/* BACK BUTTON HOVER */
+button.back:hover {
+    background: rgba(0, 180, 255, 0.15);
+    color: white;
+}

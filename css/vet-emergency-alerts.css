@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =====================
+   BODY – BACKGROUND
+===================== */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("../images/zoo_bg.png") no-repeat center center/cover;
+    color: #fff;
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 30px;
+    margin: 20px;
+    border-radius: 18px;
+
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(255, 90, 90, 0.7);
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-left i {
+    font-size: 34px;
+    color: #ff5a5a;
+}
+
+.header-left h2 {
+    font-size: 20px;
+}
+
+.header-left p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.header-right button {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid #ff5a5a;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-right button:hover {
+    background: #ff5a5a;
+    color: #000;
+}
+
+/* =====================
+   ALERTS CONTAINER
+===================== */
+.alerts-container {
+    margin: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+/* =====================
+   ALERT CARD
+===================== */
+.alert-card {
+    padding: 22px;
+    border-radius: 18px;
+
+    background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(12px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    border-left: 6px solid;
+}
+
+/* CARD TYPES */
+.alert-card.critical {
+    border-color: #ff4d4d;
+}
+
+.alert-card.warning {
+    border-color: #ffcc00;
+}
+
+/* HEADER INSIDE CARD */
+.alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.alert-header h3 {
+    font-size: 16px;
+}
+
+/* BADGES */
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.badge.critical {
+    background: #ff4d4d;
+    color: #000;
+}
+
+.badge.warning {
+    background: #ffcc00;
+    color: #000;
+}
+
+/* TEXT */
+.alert-card p {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* ACTION BUTTONS */
+.alert-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-primary {
+    flex: 1;
+    padding: 10px;
+    border-radius: 25px;
+    border: 1px solid #3fffd8;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #3fffd8;
+    color: #000;
+}
+
+.btn-success {
+    flex: 1;
+    padding: 10px;
+    border-radius: 25px;
+    border: 1px solid #4cff4c;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-success:hover {
+    background: #4cff4c;
+    color: #000;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}

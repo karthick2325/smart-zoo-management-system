@@ -1,0 +1,129 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body{
+    min-height: 100vh;
+
+    /* ZOO BACKGROUND IMAGE */
+    background: url("../images/animals/zoo_bg.png") no-repeat center center fixed;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+}
+
+
+/* MAIN CONTAINER */
+.add-animal-container{
+    width: 420px;
+    background: rgba(0,0,0,0.55);
+    border-radius: 16px;
+    padding: 25px 30px;
+
+    /* NEON BORDER GLOW */
+    box-shadow:
+        0 0 8px rgba(0, 255, 255, 0.6),
+        0 0 16px rgba(0, 255, 255, 0.4),
+        0 0 32px rgba(0, 255, 255, 0.2);
+
+    border: 1px solid rgba(0,255,255,0.4);
+}
+
+
+/* TITLE */
+.add-animal-container h2{
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* FORM */
+.add-animal-container form{
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABEL */
+.add-animal-container label{
+    font-size: 14px;
+    margin-bottom: 5px;
+    opacity: 0.9;
+}
+
+/* INPUTS */
+.add-animal-container input,
+.add-animal-container select{
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    outline: none;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* FILE INPUT */
+.add-animal-container input[type="file"]{
+    padding: 6px;
+    background: transparent;
+}
+
+/* SELECT OPTION COLOR FIX */
+.add-animal-container select option{
+    color: #000;
+}
+
+/* BUTTON */
+.add-animal-container button{
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.add-animal-container button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,114,255,0.6);
+}
+
+/* BACK LINK */
+.back-link{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.back-link a{
+    color: #00c6ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link a:hover{
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media(max-width:480px){
+    .add-animal-container{
+        width: 90%;
+        padding: 20px;
+    }
+}

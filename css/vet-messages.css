@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =====================
+   BODY – BACKGROUND (FIXED)
+===================== */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("../images/zoo_bg.png") no-repeat center center / cover;
+
+    /* ✅ FIX: background stays fixed */
+    background-attachment: fixed;
+
+    color: #ffffff;
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 30px;
+    margin: 20px;
+    border-radius: 18px;
+
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(63,255,216,0.7);
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-left i {
+    font-size: 34px;
+    color: #3fffd8;
+}
+
+.header-left h2 {
+    font-size: 20px;
+}
+
+.header-left p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.header-right button {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid #3fffd8;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-right button:hover {
+    background: #3fffd8;
+    color: #000;
+}
+
+/* =====================
+   INBOX LAYOUT
+===================== */
+.inbox-container {
+    margin: 30px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+}
+
+/* =====================
+   MESSAGE LIST
+===================== */
+.message-list {
+    padding: 20px;
+    border-radius: 20px;
+
+    background: rgba(0,0,0,0.30);
+    border: 1px solid rgba(63,255,216,0.6);
+
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+}
+
+.message-list h3 {
+    margin-bottom: 15px;
+    color: #3fffd8;
+}
+
+.message-item {
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+
+    background: rgba(0,0,0,0.35);
+    transition: 0.3s;
+}
+
+.message-item:hover {
+    background: rgba(63,255,216,0.15);
+}
+
+.message-item h4 {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.message-item p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.message-item span {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+/* UNREAD MESSAGE */
+.message-item.unread {
+    border-left: 4px solid #3fffd8;
+}
+
+/* =====================
+   MESSAGE VIEW
+===================== */
+.message-view {
+    padding: 25px;
+    border-radius: 20px;
+
+    background: rgba(0,0,0,0.30);
+    border: 1px solid rgba(63,255,216,0.6);
+
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+}
+
+.message-view h3 {
+    margin-bottom: 15px;
+    color: #3fffd8;
+}
+
+.message-content h4 {
+    margin-bottom: 8px;
+}
+
+.message-text {
+    margin-top: 10px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 900px) {
+    .inbox-container {
+        grid-template-columns: 1fr;
+    }
+}

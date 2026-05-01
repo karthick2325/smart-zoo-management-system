@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* 🌿 ZOO BACKGROUND */
+body {
+    min-height: 100vh;
+    background: 
+        linear-gradient(rgba(0, 10, 30, 0.6), rgba(0, 10, 30, 0.6)),
+        url("../images/zoo_bg.png") no-repeat center center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🟦 GLASS HOLOGRAPHIC CARD */
+.booking-container {
+    width: 420px;
+    padding: 28px;
+    border-radius: 18px;
+
+    background: rgba(10, 30, 60, 0.45);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(0, 180, 255, 0.35);
+
+    box-shadow:
+        0 0 25px rgba(0, 170, 255, 0.45),
+        inset 0 0 25px rgba(0, 170, 255, 0.15);
+
+    color: #eaf6ff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ✨ HOLOGRAPHIC SHIMMER */
+.booking-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        transparent 20%,
+        rgba(0, 200, 255, 0.15),
+        transparent 80%
+    );
+    animation: shimmer 6s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes shimmer {
+    0%   { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* 🧾 TITLE */
+.booking-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #bfe9ff;
+    text-shadow: 0 0 12px rgba(0, 180, 255, 0.8);
+}
+
+/* 🏷 LABELS */
+label {
+    display: block;
+    margin-top: 14px;
+    font-size: 14px;
+    color: #cfefff;
+}
+
+/* 🔲 INPUTS */
+input,
+select {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(0, 180, 255, 0.35);
+
+    color: #ffffff;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* INPUT FOCUS GLOW */
+input:focus,
+select:focus {
+    border-color: #00c8ff;
+    box-shadow: 0 0 12px rgba(0, 200, 255, 0.8);
+}
+
+/* PLACEHOLDER */
+input::placeholder {
+    color: rgba(200, 230, 255, 0.6);
+}
+
+/* 👥 NUMBER ROW */
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+/* 💰 TOTAL FIELD */
+#total {
+    font-weight: bold;
+    color: #00eaff;
+    text-shadow: 0 0 10px rgba(0, 234, 255, 0.8);
+}
+
+/* 🚀 BUTTON */
+button {
+    margin-top: 24px;
+    width: 100%;
+    padding: 12px;
+
+    background: linear-gradient(135deg, #00b7ff, #0066ff);
+    border: none;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    transition: 0.35s;
+
+    box-shadow:
+        0 0 15px rgba(0, 180, 255, 0.8),
+        0 0 35px rgba(0, 180, 255, 0.5);
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow:
+        0 0 25px rgba(0, 200, 255, 1),
+        0 0 45px rgba(0, 200, 255, 0.7);
+}
+
+/* BUTTON ACTIVE */
+button:active {
+    transform: scale(0.98);
+}
+
+/* ❌ STOP HOLOGRAPHIC WAVE MOVEMENT */
+.booking-container::before {
+    animation: none;
+}
+
+/* ✅ FIX DROPDOWN BACKGROUND & TEXT VISIBILITY */
+select option {
+    background-color: #0b1e33;   /* dark blue */
+    color: #eaf6ff;              /* readable text */
+}
+
+/* OPTIONAL: dropdown when opened (some browsers) */
+select {
+    background-color: rgba(10, 30, 60, 0.75);
+}
+
+/* 🔙 BACK TO DASHBOARD BUTTON */
+.back-btn {
+    margin-top: 12px;
+    width: 100%;
+    padding: 12px;
+
+    background: transparent;
+    border: 2px solid #00b7ff;
+    color: #00b7ff;
+
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.back-btn:hover {
+    background: #00b7ff;
+    color: #ffffff;
+}

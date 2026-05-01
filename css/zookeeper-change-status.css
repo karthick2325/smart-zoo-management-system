@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:url("../images/animals/zoo_bg.png") no-repeat center;
+    background-size:cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#eaffff;
+}
+
+.glass{
+    background:rgba(0,40,80,0.55);
+    border:2px solid #66ffff;
+    border-radius:18px;
+    box-shadow:0 0 30px #66ffff;
+}
+
+.status-page{
+    width:420px;
+    padding:25px;
+    text-align:center;
+}
+
+.status-page h2{
+    margin-bottom:15px;
+}
+
+.profile-mini img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    margin-bottom:10px;
+    border:2px solid #66ffff;
+}
+
+.profile-mini p{
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+select{
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #66ffff;
+    background:transparent;
+    color:#fff;
+}
+
+button{
+    padding:10px;
+    border-radius:12px;
+    border:1px solid #66ffff;
+    background:transparent;
+    color:#fff;
+    cursor:pointer;
+}
+
+button:hover{
+    box-shadow:0 0 15px #66ffff;
+}
+
+.cancel{
+    display:block;
+    margin-top:10px;
+    color:#9ff;
+    text-decoration:none;
+    font-size:13px;
+}
+
+/* ==============================
+   FIX STATUS & SELECT VISIBILITY
+   (SAFE ADDITION)
+============================== */
+
+/* Fix dropdown background & text */
+select{
+    background-color: rgba(0, 40, 80, 0.95);
+    color: #ffffff;
+}
+
+/* Fix dropdown options visibility */
+select option{
+    background-color: #002a4a;
+    color: #ffffff;
+}
+
+/* Status badge base */
+.status{
+    margin-top:12px;
+    padding:8px 16px;
+    border-radius:14px;
+    font-weight:600;
+    font-size:14px;
+    text-align:center;
+    width:140px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* ON DUTY */
+.status.on{
+    background:linear-gradient(135deg,#1eff8e,#0bbf6a);
+    color:#003a1f;
+    border:1px solid #1eff8e;
+    box-shadow:0 0 16px rgba(30,255,142,0.9);
+}
+
+/* OFF DUTY */
+.status.off{
+    background:linear-gradient(135deg,#ffd84d,#ffb300);
+    color:#4a2f00;
+    border:1px solid #ffd84d;
+    box-shadow:0 0 16px rgba(255,216,77,0.9);
+}
+
+/* ON LEAVE */
+.status.leave{
+    background:linear-gradient(135deg,#4db8ff,#0077ff);
+    color:#002040;
+    border:1px solid #4db8ff;
+    box-shadow:0 0 16px rgba(77,184,255,0.9);
+}

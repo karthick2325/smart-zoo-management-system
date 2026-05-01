@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zoo Map</title>
+<link rel="stylesheet" href="css/zoo-map.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <span class="welcome">Welcome, Visitor</span>
+        <span class="title">ZOO MAP</span>
+    </div>
+
+    <!-- Map Section -->
+    <div class="map-box">
+        <img src="images/zoo_map.png" class="map-image">
+
+        <!-- Labels -->
+        <div class="label savannah">African Savannah</div>
+        <div class="label aviary">Bird Aviary</div>
+        <div class="label reptile">Reptile House</div>
+        <div class="label elephant">Elephant Enclosure</div>
+        <div class="label food">Food Court</div>
+        <div class="label mammals">Small Mammals</div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+
+        <!-- HOME -->
+        <div class="nav-item active" onclick="goHome()">
+            <img src="images/icons/home.png">
+            <p>HOME</p>
+        </div>
+
+        <!-- TICKETS -->
+        <div class="nav-item" onclick="goTickets()">
+            <img src="images/icons/ticket.png">
+            <p>TICKETS</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function goHome(){
+    window.location.href = "/smart-zoo/zoo-visitor-dashboard.php";
+}
+
+function goTickets(){
+    window.location.href = "/smart-zoo/zoo-visitors/book-tickets-online.php";
+}
+</script>
+
+
+</body>
+</html>

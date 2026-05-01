@@ -1,0 +1,179 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ================= BODY ================= */
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center fixed;
+    background-size:cover;
+    min-height:100vh;
+    color:#eaffff;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard{
+    width:95%;
+    min-height:95vh;
+    margin:2vh auto;
+    padding:15px;
+    border:2px solid #66ffff;
+    border-radius:22px;
+    background:rgba(0,30,60,0.45);
+    box-shadow:0 0 35px rgba(0,255,255,0.8);
+    overflow-y:auto;
+}
+
+/* ================= HEADER ================= */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 18px;
+    border:1px solid #66ffff;
+    border-radius:14px;
+    background:rgba(0,80,150,0.4);
+}
+
+.user{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.user img{
+    width:46px;
+}
+.user h3{
+    font-size:15px;
+}
+.user p{
+    font-size:11px;
+    color:#9ff;
+}
+
+.header h1{
+    font-size:22px;
+    text-shadow:0 0 10px #66ffff;
+}
+
+/* ================= FORM AREA ================= */
+.form-area{
+    width:80%;
+    max-width:700px;
+    margin:35px auto;
+    padding:20px;
+    border:1px solid #66ffff;
+    border-radius:18px;
+    background:rgba(0,80,150,0.35);
+    box-shadow:0 0 15px rgba(0,255,255,0.4);
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+/* ================= FIELD ================= */
+.field{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.field label{
+    font-size:13px;
+    color:#9ff;
+}
+
+/* INPUTS */
+.field select,
+.field textarea{
+    padding:10px 12px;
+    border-radius:12px;
+    border:1px solid #66ffff;
+    background:rgba(0,60,120,0.35);
+    color:#eaffff;
+    outline:none;
+    transition:0.3s;
+}
+
+.field select:focus,
+.field textarea:focus{
+    box-shadow:0 0 12px #66ffff;
+}
+
+/* TEXTAREA */
+.field textarea{
+    resize:none;
+}
+
+/* ================= SEND BUTTON ================= */
+.send-btn-area{
+    display:flex;
+    justify-content:center;
+    margin-top:15px;
+}
+
+.send-btn{
+    background:#ff3b3b;
+    border:none;
+    padding:12px 40px;
+    border-radius:30px;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    box-shadow:0 0 20px #ff3b3b;
+    transition:0.3s;
+}
+
+.send-btn:hover{
+    box-shadow:0 0 35px #ff0000;
+    transform:scale(1.05);
+}
+
+/* ================= BOTTOM NAV ================= */
+.bottom-nav{
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    margin-top:25px;
+    padding-top:10px;
+    border-top:1px solid rgba(102,255,255,0.5);
+}
+
+.bottom-nav a{
+    text-decoration:none;
+    color:#eaffff;
+    text-align:center;
+}
+
+.bottom-nav img{
+    width:38px;
+    filter:drop-shadow(0 0 8px #66ffff);
+}
+
+.bottom-nav p{
+    font-size:11px;
+    margin-top:4px;
+}
+
+.bottom-nav a:hover{
+    filter:drop-shadow(0 0 15px #66ffff);
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+    .header{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
+
+    .form-area{
+        width:95%;
+    }
+
+    .bottom-nav{
+        gap:35px;
+    }
+}

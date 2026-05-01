@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* =====================
+   BODY – BACKGROUND
+===================== */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("../images/zoo_bg.png") no-repeat center center/cover;
+    color: #ffffff;
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 30px;
+    margin: 20px;
+    border-radius: 18px;
+
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(63,255,216,0.7);
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-left i {
+    font-size: 34px;
+    color: #3fffd8;
+}
+
+.header-left h2 {
+    font-size: 20px;
+}
+
+.header-left p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.header-right button {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid #3fffd8;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-right button:hover {
+    background: #3fffd8;
+    color: #000;
+}
+
+/* =====================
+   TABLE CONTAINER
+===================== */
+.table-container {
+    margin: 30px;
+    padding: 25px;
+    border-radius: 20px;
+
+    background: rgba(0,0,0,0.30);
+    border: 1px solid rgba(63,255,216,0.6);
+
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+    overflow-x: auto;
+}
+
+/* =====================
+   TABLE
+===================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: rgba(0,0,0,0.45);
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    color: #3fffd8;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(63,255,216,0.6);
+}
+
+td {
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ROW HOVER */
+tbody tr:hover {
+    background: rgba(63,255,216,0.08);
+}
+
+/* =====================
+   PRIORITY COLORS
+===================== */
+.high {
+    color: #ff5a5a;
+    font-weight: bold;
+}
+
+.medium {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.low {
+    color: #4cff4c;
+    font-weight: bold;
+}
+
+/* =====================
+   STATUS COLORS
+===================== */
+.pending {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.in-progress {
+    color: #3fffd8;
+    font-weight: bold;
+}
+
+.completed {
+    color: #4cff4c;
+    font-weight: bold;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    th, td {
+        font-size: 12px;
+        padding: 10px;
+    }
+}

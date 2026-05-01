@@ -1,0 +1,225 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+/* ===== BODY WITH ZOO BACKGROUND ===== */
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center fixed;
+    background-size:cover;
+    min-height:100vh;
+    color:#e9fcff;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.dashboard{
+    width:95%;
+    margin:40px auto;
+    padding:30px;
+    background:rgba(0,20,40,0.35);
+    backdrop-filter:blur(12px);
+    border:2px solid rgba(0,255,255,0.5);
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(0,255,255,0.4);
+}
+
+/* ===== HEADER ===== */
+h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:28px;
+    color:#00f7ff;
+    text-shadow:0 0 15px #00f7ff;
+}
+
+/* ===== TABLE STYLING ===== */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:rgba(0,40,80,0.25);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 25px rgba(0,255,255,0.3);
+}
+
+/* HEADER ROW */
+th{
+    background:rgba(0,80,120,0.4);
+    padding:14px;
+    color:#00ffff;
+    text-transform:uppercase;
+    font-size:13px;
+    border-bottom:1px solid rgba(0,255,255,0.5);
+}
+
+/* TABLE DATA */
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+/* ROW HOVER EFFECT */
+tr:hover{
+    background:rgba(0,255,255,0.1);
+    transition:0.3s;
+}
+
+/* ===== STATUS COLORS ===== */
+td:nth-child(3){
+    font-weight:bold;
+}
+
+td:contains("CRITICAL"){
+    color:#ff4d4d;
+}
+
+td:contains("MODERATE"){
+    color:#ffc107;
+}
+
+td:contains("RECOVERED"){
+    color:#00ff99;
+}
+
+/* ===== FORM ELEMENTS ===== */
+select{
+    padding:6px 10px;
+    border-radius:10px;
+    border:1px solid #00eaff;
+    background:rgba(0,40,80,0.5);
+    color:#fff;
+    outline:none;
+}
+
+/* UPDATE BUTTON */
+button{
+    margin-top:6px;
+    padding:6px 15px;
+    border-radius:15px;
+    border:1px solid #00eaff;
+    background:transparent;
+    color:#00f7ff;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:rgba(0,255,255,0.2);
+    box-shadow:0 0 15px #00eaff;
+}
+
+/* BACK LINK */
+a{
+    display:inline-block;
+    margin-top:25px;
+    text-decoration:none;
+    color:#00f7ff;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+a:hover{
+    text-shadow:0 0 10px #00f7ff;
+}
+
+/* ===== SCROLL FIX ===== */
+.dashboard{
+    max-height:85vh;
+    overflow-y:auto;
+}
+
+/* CUSTOM SCROLLBAR */
+.dashboard::-webkit-scrollbar{
+    width:8px;
+}
+.dashboard::-webkit-scrollbar-thumb{
+    background:#00f7ff;
+    border-radius:10px;
+}
+.dashboard::-webkit-scrollbar-track{
+    background:rgba(0,0,0,0.2);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center fixed;
+    background-size:cover;
+    color:#fff;
+    min-height:100vh;
+}
+
+.dashboard{
+    padding:40px;
+    background:rgba(0,0,40,0.5);
+    backdrop-filter:blur(8px);
+    min-height:100vh;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#00eaff;
+    text-shadow:0 0 20px #00eaff;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:rgba(0,30,60,0.4);
+    backdrop-filter:blur(6px);
+}
+
+th, td{
+    padding:12px;
+    border:1px solid rgba(0,255,255,0.3);
+    text-align:center;
+}
+
+th{
+    background:rgba(0,255,255,0.2);
+}
+
+button{
+    padding:5px 10px;
+    border:none;
+    border-radius:8px;
+    background:#00eaff;
+    color:#000;
+    cursor:pointer;
+}
+
+select, input{
+    padding:5px;
+    border-radius:6px;
+    border:none;
+}
+
+.success{
+    text-align:center;
+    color:#00ffae;
+    margin-bottom:20px;
+}
+
+.critical{color:red;}
+.moderate{color:orange;}
+.recovered{color:lightgreen;}
+
+.back{
+    display:block;
+    margin-top:20px;
+    text-align:center;
+    color:#00eaff;
+}
+
+

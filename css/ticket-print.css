@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* 🌿 ZOO BACKGROUND */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(0, 20, 40, 0.65), rgba(0, 20, 40, 0.65)),
+        url("../images/zoo_bg.png") no-repeat center center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🎫 TICKET CARD */
+.ticket {
+    width: 360px;
+    padding: 22px;
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(6px);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.25),
+        inset 0 0 10px rgba(0, 120, 200, 0.15);
+
+    color: #222;
+}
+
+/* 🦁 TITLE */
+.ticket h2 {
+    text-align: center;
+    margin-bottom: 14px;
+    font-size: 18px;
+    color: #0a4ea1;
+    letter-spacing: 0.8px;
+}
+
+/* 📄 ROWS */
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+.row span {
+    color: #555;
+}
+
+.row b {
+    color: #111;
+}
+
+/* ➖ DIVIDER */
+hr {
+    border: none;
+    border-top: 1px dashed #aaa;
+    margin: 12px 0;
+}
+
+/* 💰 TOTAL */
+.total {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0a8a3a;
+}
+
+/* 🕒 META INFO */
+.meta {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #555;
+    text-align: center;
+}
+
+/* 🖨 PRINT BUTTON */
+button {
+    margin-top: 16px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #0a4ea1;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* 🖨 PRINT MODE */
+@media print {
+
+    body {
+        background: white;
+        display: block;
+    }
+
+    .ticket {
+        box-shadow: none;
+        border: 1px solid #000;
+        border-radius: 0;
+    }
+
+    button {
+        display: none;
+    }
+}

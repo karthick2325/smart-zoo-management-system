@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:url("../images/animals/zoo_bg.png") no-repeat center center fixed;
+    background-size:cover;
+    height:100vh;
+    color:#e8faff;
+}
+
+.dashboard{
+    background:rgba(0,20,40,0.18);
+    backdrop-filter:blur(4px);
+    height:100vh;
+    padding:12px;
+    border:2px solid rgba(0,255,255,0.4);
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,255,255,0.6);
+    overflow:hidden;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:8px 15px;
+    border:1.5px solid #64f3ff;
+    border-radius:12px;
+    background:rgba(0,40,70,0.22);
+    box-shadow:0 0 12px #64f3ff;
+}
+
+.user-info{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.avatar{width:55px;}
+
+.header h1{
+    font-size:20px;
+}
+
+/* GRID */
+.top-cards,
+.mid-cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    margin-top:12px;
+}
+
+/* CARD */
+.card{
+    background:rgba(0,50,90,0.20);
+    border:1.5px solid #5ef2ff;
+    border-radius:12px;
+    padding:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+/* ONLY GLOW */
+.card:hover{
+    box-shadow:0 0 20px #5ef2ff;
+    transform:scale(1.03);
+}
+
+.card h3{
+    font-size:12px;
+    margin-bottom:5px;
+    color:#9ffbff;
+}
+
+.card img{
+    width:55px;
+    margin:6px 0;
+    filter:drop-shadow(0 0 6px #5ef2ff);
+}
+
+.card p{
+    font-size:12px;
+}
+
+.card button{
+    margin-top:6px;
+    padding:6px 18px;
+    background:transparent;
+    border:1px solid #5ef2ff;
+    color:#cfffff;
+    border-radius:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Button glow only */
+.card button:hover{
+    box-shadow:0 0 12px #5ef2ff;
+}
+
+/* SEND ALERT */
+.alert-card{
+    border-color:#ff4d4d;
+}
+
+.alert-card:hover{
+    box-shadow:0 0 22px #ff4d4d;
+}
+
+.card .danger{
+    border-color:#ff4d4d;
+    color:#ffbaba;
+}
+
+.card .danger:hover{
+    box-shadow:0 0 15px #ff4d4d;
+}
+
+/* HEALTH */
+.health-status{
+    margin-top:12px;
+    padding:10px;
+    border:1.5px solid #5ef2ff;
+    border-radius:12px;
+    background:rgba(0,40,70,0.22);
+}
+
+.bar{
+    display:flex;
+    height:12px;
+    border-radius:8px;
+    overflow:hidden;
+}
+
+.good{width:55%;background:#33ffcc;}
+.moderate{width:30%;background:#ffcc00;}
+.critical{width:15%;background:#ff4444;}
+
+.legend{
+    display:flex;
+    gap:15px;
+    font-size:11px;
+}
+
+.good-text{color:#33ffcc;}
+.moderate-text{color:#ffcc00;}
+.critical-text{color:#ff4444;}
+
+/* BOTTOM NAV */
+.bottom-nav{
+    position:absolute;
+    bottom:8px;
+    right:15px;
+    display:flex;
+    gap:35px;
+}
+
+.bottom-nav a{
+    text-align:center;
+    text-decoration:none;
+    color:#c8faff;
+}
+
+.bottom-nav img{
+    width:48px;
+    filter:drop-shadow(0 0 8px #5ef2ff);
+}
+
+.bottom-nav a:hover{
+    filter:drop-shadow(0 0 15px #5ef2ff);
+}
